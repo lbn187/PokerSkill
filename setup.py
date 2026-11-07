@@ -11,7 +11,7 @@ with open("README.md", encoding="utf-8") as f:
 
 setup(
     name="pokerskill-agent",
-    version="3.0.0",
+    version="3.0.1",
     description="PokerSkill: LLMs Can Play Expert-Level Poker without Training or Solvers",
     long_description=long_description,
     long_description_content_type="text/markdown",
