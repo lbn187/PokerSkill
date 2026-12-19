@@ -14,7 +14,7 @@
 A live HUNL arena is available at **https://lbn187.github.io/pokerskill/**.
 
 - **Human vs. PokerSkill** in the browser. No hand limit: press *Next hand* to continue; seats alternate every hand (you are BB, then BTN, ...).
-- **Opponent options**: human, the rule-based PokerSkill agents (`rule_first`, `rule_random`, `rule_best`), an LLM with the default prompt (`llm_default`), an LLM with the full PokerSkill skills (`skill_llm`), your own OpenAI-compatible LLM API (`llm_custom`), or your own Poker AI API endpoint (`agent_api`: the arena POSTs the game state and expects `{action, amount}` back). The free API pairs your own Poker AI API with rule-based PokerSkill only (no LLM).
+- **Opponent options**: human, the rule-based PokerSkill (`rule_based`: 60% best + 40% uniform, no LLM), an LLM with the default prompt (`llm_default`), an LLM with the full PokerSkill skills (`skill_llm`), your own OpenAI-compatible LLM API (`llm_custom`), or your own Poker AI API endpoint (`agent_api`: the arena POSTs the game state and expects `{action, amount}` back). The free API pairs your own Poker AI API with rule-based PokerSkill only (no LLM).
 - **Free trial**: 10 credits per new session, 1 credit per LLM decision (rule-based AI is free — no credits or tokens). The trial model is `deepseek-v41-flash-1214` (max thinking).
 - **API**: every match is also available as a JSON API — `POST /api/v1/session` returns a token; `POST /api/v1/matches` starts a match; `GET /api/v1/matches/{id}` returns the state; `POST /api/v1/matches/{id}/action` submits a human action; `POST /api/v1/decide` answers one decision on a game state in the same JSON format as `pokerskill_agent/examples/`. The live API base URL is published in https://lbn187.github.io/pokerskill/api-base.js.
 
