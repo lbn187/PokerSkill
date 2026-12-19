@@ -9,18 +9,6 @@
 **Affiliation:** Tsinghua University  
 **Email:** li-bn22@mails.tsinghua.edu.cn
 
-# 招实习生
-
-我认为PokerSkill方法可直接应用到多人扑克、奥马哈、麻将、斗地主、象棋、围棋、军棋等游戏上。招本科实习生帮忙编写这些相关游戏的Agent和Skill。计算资源、API资源均十分充足。
-
-# 招人类AI测试者
-
-我认为PokerSkill，加上一定程度的对手剥削，能够在无限注单挑德州扑克上达到甚至超过职业牌手的水平。我乐意提供免费的对战API，供较高水平的玩家进行测试。在线对战与 API 入口：https://lbn187.github.io/pokerskill/ 。
-
-此外，我们的另一个扑克AI产品可以在2-9人的任意扑克场景下（任意规则、任意筹码量、任意人数、随便limp），给出实时的决策。我们的AI已经显著战胜了多位GPI排名前100的职业牌手，在6人扑克场景下的赢率达到接近百手10个大盲注，胜率两倍于之前发表在Science的多人扑克AI，Pluribus（且该AI只支持一个规则、固定筹码量）。为了提升产品的可靠性，我正在寻找GPI全球排名在最近10年达到过世界前10000的职业牌手进行测试，可提供较为丰厚的测试报酬（联系邮箱：li-bn22@mails.tsinghua.edu.cn）。我的愿景是：当这个产品完成以后，人人都可以低成本地获得高性能决策AI，在线扑克直接灰飞烟灭。
-
----
-
 ## Play Against PokerSkill Online
 
 A live HUNL arena is available at **https://lbn187.github.io/pokerskill/**.
@@ -31,6 +19,16 @@ A live HUNL arena is available at **https://lbn187.github.io/pokerskill/**.
 - **API**: every match is also available as a JSON API — `POST /api/v1/session` returns a token; `POST /api/v1/matches` starts a match; `GET /api/v1/matches/{id}` returns the state; `POST /api/v1/matches/{id}/action` submits a human action; `POST /api/v1/decide` answers one decision on a game state in the same JSON format as `pokerskill_agent/examples/`. The live API base URL is published in https://lbn187.github.io/pokerskill/api-base.js.
 
 For research and testing only (see the CC BY-NC 4.0 license).
+
+# 招实习生
+
+我认为PokerSkill方法可直接应用到多人扑克、奥马哈、麻将、斗地主、象棋、围棋、军棋等游戏上。招本科实习生帮忙编写这些相关游戏的Agent和Skill。计算资源、API资源均十分充足。
+
+# 招人类AI测试者
+
+我认为PokerSkill，加上一定程度的对手剥削，能够在无限注单挑德州扑克上达到甚至超过职业牌手的水平。我乐意提供免费的对战API，供较高水平的玩家进行测试。在线对战与 API 入口：https://lbn187.github.io/pokerskill/ 。
+
+此外，我们的另一个扑克AI产品可以在2-9人的任意扑克场景下（任意规则、任意筹码量、任意人数、随便limp），给出实时的决策。我们的AI已经显著战胜了多位GPI排名前100的职业牌手，在6人扑克场景下的赢率达到接近百手10个大盲注，胜率两倍于之前发表在Science的多人扑克AI，Pluribus（且该AI只支持一个规则、固定筹码量）。为了提升产品的可靠性，我正在寻找GPI全球排名在最近10年达到过世界前10000的职业牌手进行测试，可提供较为丰厚的测试报酬（联系邮箱：li-bn22@mails.tsinghua.edu.cn）。我的愿景是：当这个产品完成以后，人人都可以低成本地获得高性能决策AI，在线扑克直接灰飞烟灭。
 
 ## Intro
 
