@@ -3,6 +3,7 @@
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
 [![Paper](https://img.shields.io/badge/arXiv-2605.30094-b31b1b.svg)](https://arxiv.org/abs/2605.30094)
+[![Play Online](https://img.shields.io/badge/Play%20Online-PokerSkill%20Arena-4f46e5.svg)](https://lbn187.github.io/pokerskill/)
 
 **Authors:** Boning Li, Baoxiang Wang, Longbo Huang  
 **Affiliation:** Tsinghua University  
@@ -14,11 +15,22 @@
 
 # 招人类AI测试者
 
-我认为PokerSkill，加上一定程度的对手剥削，能够在无限注单挑德州扑克上达到甚至超过职业牌手的水平。我乐意提供免费的对战API，供较高水平的玩家进行测试。
+我认为PokerSkill，加上一定程度的对手剥削，能够在无限注单挑德州扑克上达到甚至超过职业牌手的水平。我乐意提供免费的对战API，供较高水平的玩家进行测试。在线对战与 API 入口：https://lbn187.github.io/pokerskill/ 。
 
 此外，我们的另一个扑克AI产品可以在2-9人的任意扑克场景下（任意规则、任意筹码量、任意人数、随便limp），给出实时的决策。我们的AI已经显著战胜了多位GPI排名前100的职业牌手，在6人扑克场景下的赢率达到接近百手10个大盲注，胜率两倍于之前发表在Science的多人扑克AI，Pluribus（且该AI只支持一个规则、固定筹码量）。为了提升产品的可靠性，我正在寻找GPI全球排名在最近10年达到过世界前10000的职业牌手进行测试，可提供较为丰厚的测试报酬（联系邮箱：li-bn22@mails.tsinghua.edu.cn）。我的愿景是：当这个产品完成以后，人人都可以低成本地获得高性能决策AI，在线扑克直接灰飞烟灭。
 
 ---
+
+## Play Against PokerSkill Online
+
+A live HUNL arena is available at **https://lbn187.github.io/pokerskill/**.
+
+- **Human vs. PokerSkill** in the browser: 200BB heads-up no-limit hold'em, 20 hands per match.
+- **Opponent options**: human, the rule-based PokerSkill agents (`rule_first`, `rule_random`, `rule_best`), an LLM with the default prompt (`llm_default`), an LLM with the full PokerSkill skills (`skill_llm`), or your own OpenAI-compatible LLM API (`llm_custom`).
+- **Free trial**: 10 credits per new session, 1 credit per LLM decision. The trial model is `deepseek-v41-flash-1214` (max thinking).
+- **API**: every match is also available as a JSON API — `POST /api/v1/session` returns a token; `POST /api/v1/matches` starts a match; `GET /api/v1/matches/{id}` returns the state; `POST /api/v1/matches/{id}/action` submits a human action; `POST /api/v1/decide` answers one decision on a game state in the same JSON format as `pokerskill_agent/examples/`. The live API base URL is published in https://lbn187.github.io/pokerskill/api-base.js.
+
+For research and testing only (see the CC BY-NC 4.0 license).
 
 ## Intro
 
